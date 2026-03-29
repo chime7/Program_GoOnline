@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProgramGoOnline.vcxproj" Id="ac66a585-c492-4289-8f5f-a06e2a36641a" />
+</Solution>
